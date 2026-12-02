@@ -74,7 +74,7 @@
                             <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
                             <circle cx="12" cy="7" r="4"></circle>
                         </svg>
-                        <input type="text" name="login_id" required value="{{ old('login_id', 'farah@gmail.com') }}" placeholder="farah@gmail.com atau 0812..." class="text-xs text-slate-800 font-semibold w-full bg-transparent focus:outline-none placeholder:text-slate-400">
+                        <input type="text" name="login_id" required value="{{ old('login_id', 'farah@gmail.com') }}" autocomplete="username" autocapitalize="none" spellcheck="false" placeholder="farah@gmail.com atau 0812..." class="text-xs text-slate-800 font-semibold w-full bg-transparent focus:outline-none placeholder:text-slate-400">
                     </div>
                     @error('login_id')
                         <p class="text-rose-600 text-[11px] font-semibold mt-1">{{ $message }}</p>
@@ -95,7 +95,7 @@
                             <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
                             <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
                         </svg>
-                        <input type="password" name="password" id="password-field" required value="password" placeholder="••••••••••••" class="text-xs text-slate-800 font-semibold w-full bg-transparent focus:outline-none placeholder:text-slate-400">
+                        <input type="password" name="password" id="password-field" required value="" autocomplete="current-password" placeholder="••••••••••••" class="text-xs text-slate-800 font-semibold w-full bg-transparent focus:outline-none placeholder:text-slate-400">
                         <button type="button" onclick="togglePasswordVisibility()" class="text-slate-400 hover:text-slate-600 focus:outline-none">
                             <svg id="eye-icon" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                                 <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
