@@ -255,11 +255,12 @@ shuttlego/
 ## 📚 Dokumentasi Tambahan
 
 Untuk materi pembelajaran lengkap dan panduan migrasi laptop, silakan baca berkas berikut:
-- 📖 [MATERI_PEMBELAJARAN.md](file:///d:/shuttlego/MATERI_PEMBELAJARAN.md) — Bedah tuntas struktur kode, alur logika fitur diskon dari database hingga antarmuka, serta penjelasan menyeluruh seluruh modul aplikasi.
-- 💻 [PANDUAN_PINDAH_LAPTOP.md](file:///d:/shuttlego/PANDUAN_PINDAH_LAPTOP.md) — Panduan praktis langkah demi langkah memindahkan dan menjalankan project ini di komputer/laptop penguji tanpa kendala.
+- 📖 [MATERI_PEMBELAJARAN.md](MATERI_PEMBELAJARAN.md) — Bedah tuntas struktur kode, alur logika fitur diskon dari database hingga antarmuka, serta penjelasan menyeluruh seluruh modul aplikasi.
+- 💻 [PANDUAN_PINDAH_LAPTOP.md](PANDUAN_PINDAH_LAPTOP.md) — Panduan praktis langkah demi langkah memindahkan dan menjalankan project ini di komputer/laptop penguji tanpa kendala.
 
 ---
-*Dibuat dengan dedikasi untuk Tugas Project PSAS MK-3 Pemrograman Web — Kelas XI PPLG.*
-#   s h u t t l e g o  
- #   s h u t t l e g o  
- 
+---
+
+**Dibuat dengan dedikasi untuk Tugas Project PSAS MK-3 Pemrograman Web — Kelas XI PPLG 5.**
+
+#ShuttleGO #Laravel #PPLG
